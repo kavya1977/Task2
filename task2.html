@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2</title>
+    <link rel="stylesheet" href="task2.css">
+</head>
+<body>
+
+    <!-- Flexbox Navigation -->
+    <nav class="navbar">
+        <h2>My Website</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- CSS Grid Layout -->
+    <div class="grid-container">
+
+        <!-- Contact Form -->
+        <div class="box">
+            <h2>Contact Form</h2>
+
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Enter Name">
+                <input type="email" id="email" placeholder="Enter Email">
+                <button type="submit">Submit</button>
+            </form>
+
+            <p id="formMessage"></p>
+        </div>
+
+        <!-- Dynamic To-Do List -->
+        <div class="box">
+            <h2>To-Do List</h2>
+
+            <input type="text" id="taskInput" placeholder="Enter Task">
+            <button onclick="addTask()">Add Task</button>
+
+            <ul id="taskList"></ul>
+        </div>
+
+    </div>
+
+    <script src="task2.js"></script>
+
+</body>
+</html>
